@@ -1,0 +1,14 @@
+[
+  {
+    "ip": "185.220.101.1",
+    "country": "Russia",
+    "failed_attempts": 15,
+    "mfa": false
+  },
+  {
+    "ip": "192.168.1.10",
+    "country": "Norway",
+    "failed_attempts": 2,
+    "mfa": true
+  }
+]
